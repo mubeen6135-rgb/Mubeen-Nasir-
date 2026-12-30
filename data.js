@@ -1,50 +1,48 @@
+
 // Sirf yahi file edit karein. Jo cheez nahi chahiye usay "" ya [] kar dein.
 const portfolioData = {
-  name: "Ali Raza",
-  roles: ["Graphic Designer", "Video Editor", "Website Developer"],
-  tagline: "I design brands, edit videos and build websites for small businesses.",
+  name: "Mubeen Nasir",
+  roles: ["Graphic Designer", "Presentation Designer"],
+  tagline: "I design graphics and presentations that make your message clear.",
   profileImage: "images/profile.jpg",
-  about: "I’m a creative professional working in graphic design, video editing and website development. I help businesses and creators look good online, from logos and social media posts to engaging videos and responsive websites. I focus on clean design, clear communication and timely delivery.",
+  about: "I’m Mubeen Nasir, a graphic and presentation designer based in Sheikhupura, Pakistan. I help businesses, students and creators present their ideas well, from logos and social media posts to complete slide decks. I focus on clean design and clear communication.",
 
   info: {
-    City: "Lahore, Pakistan",
-    Email: "yourname@example.com",
-    Phone: "+92 300 0000000",
-    Experience: "3 years",
-    Languages: "Urdu, English"
+    City: "Sheikhupura, Pakistan",
+    Email: "",       // mubeen6135@gmail.com
+    Phone: "+92 321 4009753",
+    Experience: "",  // misal: "5 years"
+    Languages: ""    // misal: "Urdu, English"
   },
 
   services: [
     { title: "Graphic design", text: "Logos, social media posts, flyers and brand identity that keep your business looking consistent." },
-    { title: "Video editing", text: "Reels, promos and YouTube videos with clean cuts, captions, colour and sound." },
-    { title: "Website development", text: "Fast, responsive websites that work well on phones and are easy to update." }
+    { title: "Presentation design", text: "Clean, professional slides for business, pitches, classes and reports." }
   ],
 
-  skills: ["Photoshop", "Illustrator", "Premiere Pro", "After Effects", "HTML", "CSS", "JavaScript"],
+  // jo software aate hain woh bhi yahan likhein, misal: "Photoshop", "Canva", "PowerPoint"
+  skills: ["Graphic Design", "Presentation Design"],
 
   // category se filter buttons khud bante hain
+  // naya project add karne ke liye yeh line copy karein aur shuru se // hata dein:
+  // { title: "Project ka naam", category: "Design", image: "images/project1.jpg", text: "Chhoti si detail.", link: "" },
   projects: [
-    { title: "Cafe brand identity", category: "Design", image: "images/project1.jpg", text: "Logo, menu and social posts.", link: "" },
-    { title: "Product promo video", category: "Video", image: "images/project2.jpg", text: "30 second ad edit.", link: "https://youtube.com/" },
-    { title: "Restaurant website", category: "Web", image: "images/project3.jpg", text: "Responsive one page site.", link: "https://example.com/" }
   ],
 
+  // misal: { title: "Degree ka naam", place: "College ya University", year: "2020 – 2024" },
   education: [
-    { title: "BS Computer Science", place: "Your University", year: "2020 – 2024" },
-    { title: "Intermediate", place: "Your College", year: "2018 – 2020" }
   ],
 
   // link mein certificate ki image ya PDF ka path dein
+  // misal: { title: "Course ka naam", place: "Institute", year: "2024", link: "" },
   certificates: [
-    { title: "Graphic Design Course", place: "Institute name", year: "2023", link: "" },
-    { title: "Web Development Course", place: "Institute name", year: "2024", link: "" }
   ],
 
   links: {
-    Facebook: "https://facebook.com/yourname",
-    Instagram: "https://instagram.com/yourname",
-    Fiverr: "https://fiverr.com/yourname",
+    Facebook: "",
+    Instagram: "",
+    Fiverr: "",
     YouTube: "",
-    WhatsApp: "https://wa.me/923000000000"
+    WhatsApp: "https://wa.me/923214009753"
   }
 };
